@@ -112,10 +112,10 @@
     <div class="controls-bar">
         <div class="month-nav">
             <button id="btnPrev">← Previous</button>
-            <div class="month-display" id="monthDisplay">November 2026 (1–29)</div>
+            <div class="month-display" id="monthDisplay">December 2026 (1–6)</div>
             <button id="btnNext">Next →</button>
         </div>
-        <div class="data-note" id="dataNote">Data through November 29, 2026</div>
+        <div class="data-note" id="dataNote">Data through December 6, 2026</div>
     </div>
 
     <div class="container">
@@ -178,8 +178,8 @@
 
     <script>
         // ─── DATA ────────────────────────────────────────────────────
-        const MONTHS = ['March 2026','April 2026','May 2026','June 2026 (1–29)','July 2026','August 2026','September 2026','October 2026','November 2026 (1–29)'];
-        let currentMonthIdx = 8;
+        const MONTHS = ['March 2026','April 2026','May 2026','June 2026 (1–29)','July 2026','August 2026','September 2026','October 2026','November 2026', 'December 2026 (1–6)'];
+        let currentMonthIdx = 9;
 
         const argyleMonthly = [
           {
@@ -277,18 +277,31 @@
             status: 'Improving', note: 'Full-month October actuals (Google Ads custom range Oct 1–31). Holidays - Corporate was the sole active asset group (all others, including Evergreen, paused), delivering 28.06 conversions at a $20.54 CPA — essentially level with September\'s $20.41 record low. Est. 4793 Meta campaign completed Oct 31 with 2,561 landing page views at $0.22/LPV — full-month actual. Est. 4838 (Nov) began delivering in October but is excluded from October reporting.'
           },
           {
-            month: 'November 2026 (1–29)', impr: 31368, clicks: 153, spend: 551.34, conv: 15.36, cpc: 3.60,
-            ctr: 0.49, costConv: 35.89,
-            assetGroups: [
-              { name: 'Evergreen',            impr: 2946,  clicks: 18,  ctr: '0.61%', spend: 109.22, conv: 0,    costConv: null, status: 'Active' },
-              { name: 'Holidays - Corporate', impr: 19334, clicks: 81,  ctr: '0.42%', spend: 307.54, conv: 15.36, costConv: 20.02, status: 'Paused' },
-              { name: 'WorldCup Event Space', impr: 0,     clicks: 0,   ctr: '—',     spend: 0,      conv: 0,    costConv: null, status: 'Paused' },
-              { name: 'Corporate Events',     impr: 0,     clicks: 0,   ctr: '—',     spend: 0,      conv: 0,    costConv: null, status: 'Paused' },
-              { name: 'Weddings',             impr: 0,     clicks: 0,   ctr: '—',     spend: 0,      conv: 0,    costConv: null, status: 'Paused' },
-              { name: 'NPO (Gala)',           impr: 9088,  clicks: 54,  ctr: '0.59%', spend: 134.58, conv: 0,    costConv: null, status: 'Active' },
-            ],
-            status: 'Needs Attention', note: 'Nov 1–29 — Holidays - Corporate (all 15.36 November conversions, $20.02 CPA) has been paused since about Nov 16. NPO (Gala) and Evergreen, re-enabled mid-month, have since spent $243.80 on 12,034 impressions with no conversions, so blended CPA rose to $35.89 (from $28.04 at Nov 22). Asset-group clicks are estimated: Holidays - Corporate keeps its 81 Nov 1–15 clicks and the remainder is split by impression share. Est. 4838 Meta campaign (Nov): 955 landing page views at $0.44/LPV; its lifetime budget is spent. Est. 4861 (Dec) is scheduled to start Dec 1.'
-          }
+    month: 'November 2026', impr: 31406, clicks: 156, spend: 553.03, conv: 15.36, cpc: 3.55,
+    ctr: 0.50, costConv: 36.00,
+    assetGroups: [
+      { name: 'Evergreen', impr: 2973, clicks: 18, ctr: '0.61%', spend: 110.59, conv: 0, costConv: null, status: 'Active' },
+      { name: 'Holidays - Corporate', impr: 19334, clicks: 81, ctr: '0.42%', spend: 307.54, conv: 15.36, costConv: 20.02, status: 'Paused' },
+      { name: 'WorldCup Event Space', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'Corporate Events', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'Weddings', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'NPO (Gala)', impr: 9099, clicks: 57, ctr: '0.63%', spend: 134.91, conv: 0, costConv: null, status: 'Active' },
+    ],
+    status: 'Needs Attention', note: 'Full-month November actuals (Google Ads custom range Nov 1–30). Holidays - Corporate drove all 15.36 November conversions ($20.02 CPA) before it was paused around Nov 16. NPO (Gala) and Evergreen, re-enabled mid-month, spent $245.50 on 12,072 impressions with no November conversions, so blended CPA finished at $36.01. Asset-group clicks are estimated: Holidays - Corporate keeps its 81 Nov 1–15 clicks and the remainder is split by impression share. Est. 4838 Meta campaign completed Nov 30 with 955 landing page views at $0.45/LPV ($425.00 spend).'
+  },
+  {
+    month: 'December 2026 (1–6)', impr: 7628, clicks: 58, spend: 114.94, conv: 3.0, cpc: 1.98,
+    ctr: 0.76, costConv: 38.31,
+    assetGroups: [
+      { name: 'Evergreen', impr: 1393, clicks: 11, ctr: '0.79%', spend: 38.17, conv: 1.0, costConv: 38.17, status: 'Active' },
+      { name: 'Holidays - Corporate', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'WorldCup Event Space', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'Corporate Events', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'Weddings', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
+      { name: 'NPO (Gala)', impr: 6235, clicks: 47, ctr: '0.75%', spend: 76.77, conv: 2.0, costConv: 38.38, status: 'Active' },
+    ],
+    status: 'Mixed', note: 'Dec 1–6 — NPO (Gala) and Evergreen are the only active asset groups and have restarted conversions: 3.00 in six days (NPO 2.00, Evergreen 1.00) at a $38.31 blended CPA. Holidays - Corporate remains paused. Asset-group clicks are estimated by impression share (the asset-group report shows interactions, not clicks). Est. 4861 Meta campaign (Dec): 383 landing page views at $0.24/LPV on $90.13 of its $425 lifetime budget.'
+  }
         ];
 
         // ── ARGYLE META MONTHLY ──
@@ -301,7 +314,8 @@
           { month: 'August 2026',  campaign: 'Est. 4742', lpv: 2392, reach: 61842,  spend: 620.83, cpl: 0.26,  status: 'Completed Aug 31' },
           { month: 'September 2026', campaign: 'Est. 4773', lpv: 2789, reach: 44604, spend: 637.36, cpl: 0.23, status: 'Completed Sep 30' },
           { month: 'October 2026', campaign: 'Est. 4793', lpv: 2561, reach: 28703, spend: 574.67, cpl: 0.22, status: 'Completed Oct 31' },
-          { month: 'November 2026 (1–29)', campaign: 'Est. 4838', lpv: 955, reach: 35953, spend: 424.95, cpl: 0.44, status: 'Budget spent' },
+          { month: 'November 2026', campaign: 'Est. 4838', lpv: 955, reach: 35953, spend: 425.00, cpl: 0.45, status: 'Completed Nov 30' },
+          { month: 'December 2026 (1–6)', campaign: 'Est. 4861', lpv: 383, reach: 6384, spend: 90.13, cpl: 0.24, status: 'Active' },
         ];
 
         const argyleHighlights = [
@@ -313,7 +327,8 @@
           ['Evergreen drove most of August\u2019s 29,495 impressions before being paused for asset-group review; Holidays - Corporate launched as the new active asset group late in the month.','Cost/conv improved to $23.16 for the full month as the $19/day budget scaled spend across the transition.','Meta campaign \u2018Est. 4742\u2019 completed August 31 with 2,392 landing page views on $620.83 spend ($0.26 per LPV) \u2014 a full-month record.'],
           ['September (final): Holidays - Corporate carried 99% of impressions (36,389 of 36,675) and 26.07 of 28.07 conversions at $21.69 cost/conv.','Cost/conv closed at $20.41 for the full month \u2014 the lowest of any month to date \u2014 on $572.88 spend. Evergreen stayed paused after logging only 286 impressions.','Meta campaign \u2018Est. 4773\u2019 completed September 30 with 2,789 landing page views on $637.36 spend ($0.23 per LPV).'],
           ['October (final): Holidays - Corporate carried all Argyle delivery — 32,127 impressions and 28.06 conversions — with Evergreen and all other groups paused.','Cost/conv closed at $20.54 on $576.22 spend, essentially matching September\'s $20.41 record low.','Meta campaign \u2018Est. 4793\u2019 completed October 31 with 2,561 landing page views on $574.67 spend ($0.22 per LPV). Est. 4838 (Nov) is excluded from October reporting.'],
-          ['November (1–29): Holidays - Corporate has been paused since about Nov 16; NPO (Gala) and Evergreen have spent $243.80 on 12,034 impressions with no conversions.','Cost/conv rose to $35.89 on 15.36 conversions and $551.34 spend — up from $28.04 at Nov 22, with no new conversions since mid-month.','Meta campaign \u2018Est. 4838\u2019 (Nov) finished at 955 landing page views on $424.95 ($0.44 per LPV); its budget is spent. \u2018Est. 4861\u2019 (Dec) is scheduled to start Dec 1.']
+          ['November (final): Holidays - Corporate delivered all 15.36 conversions ($20.02/conv) before being paused around Nov 16; NPO (Gala) and Evergreen spent $245.50 on 12,072 impressions without converting in November.','Cost/conv closed at $36.01 on $553.03 spend, up from October\'s $20.54.','Meta campaign \u2018Est. 4838\u2019 completed November 30 with 955 landing page views on $425.00 spend ($0.45 per LPV).'],
+          ['December (1–6): NPO (Gala) and Evergreen have restarted conversions — 3.00 in six days at $38.31/conv on $114.94 spend.','NPO (Gala) carries 82% of impressions (6,235 of 7,628) with 2.00 conversions; Evergreen added 1.00. Holidays - Corporate stays paused.','Meta campaign \u2018Est. 4861\u2019 (Dec) has 383 landing page views on $90.13 ($0.24 per LPV) of its $425 lifetime budget.']
         ];
 
         let momChart = null;
@@ -539,7 +554,7 @@
           document.getElementById('btnPrev').disabled = idx === 0;
           document.getElementById('btnNext').disabled = idx === MONTHS.length - 1;
           document.getElementById('dataNote').textContent =
-            (() => { const m = MONTHS[idx]; const pm = m.match(/^(\w+) \d{4} \(1–(\d+)\)$/); if (pm) return `Data through ${pm[1]} ${pm[2]}, 2026`; const mo = m.replace(' 2026',''); const dl = {March:31,April:30,May:31,June:30,July:31,August:31,September:30,October:31,November:30}; return `Data through ${mo} ${dl[mo]}, 2026`; })();
+            (() => { const m = MONTHS[idx]; const pm = m.match(/^(\w+) \d{4} \(1–(\d+)\)$/); if (pm) return `Data through ${pm[1]} ${pm[2]}, 2026`; const mo = m.replace(' 2026',''); const dl = {March:31,April:30,May:31,June:30,July:31,August:31,September:30,October:31,November:30,December:31}; return `Data through ${mo} ${dl[mo]}, 2026`; })();
 
           renderYTD(idx);
           renderKPI(idx);
